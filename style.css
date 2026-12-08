@@ -1,0 +1,183 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf7ff;
+    color: #25445c;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #87ceeb;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 12px #9bcfe0;
+}
+
+header h2 {
+    color: white;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #245a7a;
+}
+
+/* SEMUA SECTION */
+section {
+    padding: 70px 10%;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #299acb;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* BERANDA */
+#beranda {
+    background: linear-gradient(
+        135deg,
+        #87ceeb,
+        #d9f3ff
+    );
+    padding: 100px 10%;
+    border-radius: 0 0 40px 40px;
+}
+
+#beranda h1 {
+    font-size: 40px;
+    color: #205675;
+    margin: 15px 0;
+}
+
+#beranda h4 {
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+#beranda p {
+    color: #315a70;
+    max-width: 650px;
+    margin-bottom: 15px;
+}
+
+/* TENTANG */
+#tentang {
+    background: #ffffff;
+    margin: 30px 5%;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #b9e4f5;
+}
+
+#tentang p {
+    margin-bottom: 15px;
+}
+
+/* KEAHLIAN */
+#keahlian {
+    text-align: center;
+}
+
+#keahlian ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+#keahlian ul li {
+    background: #87ceeb;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+/* PROYEK */
+#proyek {
+    background: #d9f3ff;
+    border-radius: 30px;
+}
+
+#proyek p {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #b9e4f5;
+}
+
+/* KONTAK */
+#kontak {
+    text-align: center;
+    background: white;
+    margin: 30px 5%;
+    border-radius: 20px;
+}
+
+#kontak p {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #5bb9df;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+
+    #beranda h1 {
+        font-size: 30px;
+    }
+
+    #keahlian ul {
+        flex-direction: column;
+    }
+}
